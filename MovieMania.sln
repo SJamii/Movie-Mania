@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{EE3C179C-D2FE-49C9-B5CC-90EC19906890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieService", "MovieService\MovieService.csproj", "{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService", "UserService\UserService.csproj", "{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RatingService", "RatingService\RatingService.csproj", "{2F834281-E691-4CDB-BE48-4AA90D372AD3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api Gateway", "Api Gateway", "{0ED967C0-5D35-47BF-A41E-072BA7143A70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieGateway", "MovieGateway\MovieGateway.csproj", "{CDF99A93-D147-4AFA-891B-489BEF358CCA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Auth", "Auth", "{5073268C-2B50-4AF0-B263-06F60A0724DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "AuthService\AuthService.csproj", "{B079179C-B6D1-4ED0-929E-923380C05053}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F834281-E691-4CDB-BE48-4AA90D372AD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F834281-E691-4CDB-BE48-4AA90D372AD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F834281-E691-4CDB-BE48-4AA90D372AD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F834281-E691-4CDB-BE48-4AA90D372AD3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDF99A93-D147-4AFA-891B-489BEF358CCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDF99A93-D147-4AFA-891B-489BEF358CCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDF99A93-D147-4AFA-891B-489BEF358CCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDF99A93-D147-4AFA-891B-489BEF358CCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B079179C-B6D1-4ED0-929E-923380C05053}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B079179C-B6D1-4ED0-929E-923380C05053}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B079179C-B6D1-4ED0-929E-923380C05053}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B079179C-B6D1-4ED0-929E-923380C05053}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{17D1F8E6-41D7-4D2E-BAEE-56A9C6ABEBCE} = {EE3C179C-D2FE-49C9-B5CC-90EC19906890}
+		{C7E6AF8C-946B-4373-85A6-1F5A684FCCF3} = {EE3C179C-D2FE-49C9-B5CC-90EC19906890}
+		{2F834281-E691-4CDB-BE48-4AA90D372AD3} = {EE3C179C-D2FE-49C9-B5CC-90EC19906890}
+		{CDF99A93-D147-4AFA-891B-489BEF358CCA} = {0ED967C0-5D35-47BF-A41E-072BA7143A70}
+		{B079179C-B6D1-4ED0-929E-923380C05053} = {5073268C-2B50-4AF0-B263-06F60A0724DD}
+	EndGlobalSection
+EndGlobal
